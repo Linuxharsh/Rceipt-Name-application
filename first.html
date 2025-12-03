@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receipt-name</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Receipt-name</h1>
+    </header>
+    <main>
+      <section id="add-receipt">
+        <h3>Add a Receipt-name</h3>
+        <input type="text" id="Receipt-name" placeholder="Enter Receipt-name" />
+        <textarea id="ingredients" placeholder="Ingredients"></textarea>
+        <textarea id="instruction" placeholder="Preparation steps"></textarea>
+        <input type="file" id="receiptImage" placeholder="upload Image" />
+        <button id="addbtn">Add receipt</button>
+      </section>
+
+      <section id="Receipt-list">
+        <h2>Receipt-list</h2>
+        <ul id="Receipt-list"></ul>
+      </section>
+      <section id="search">
+        <h2>Search</h2>
+        <input type="text" id="searchInput" placeholder="Search by name" />
+        <button id="searchbtn">Search</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>created by Harsh</p>
+    </footer>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
